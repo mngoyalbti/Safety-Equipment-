@@ -1,1 +1,1 @@
-# Safety-Equipment-
+# Safety-Equipment
